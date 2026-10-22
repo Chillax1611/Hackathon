@@ -24,7 +24,7 @@ está diseñada para el cliente y exige permisos y RLS adecuados en las futuras 
 
 ## Alcance de esta base
 
-Hay una página inicial y `/api/health` para comprobar acceso al Data API de Supabase.
+Hay una página inicial y `/api/health` para comprobar acceso al servicio Auth de Supabase.
 No hay usuarios de prueba, tablas de negocio, autenticación de aplicación, pagos,
 dominio propio ni aplicación Flutter. Se implementarán según los requisitos del producto.
 No se han cambiado los planes de las cuentas ni configurado servicios de pago.

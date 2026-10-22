@@ -12,9 +12,10 @@ Requiere Node.js 22 y npm.
 3. `npm run dev`
 4. Abrir http://localhost:3000 y http://localhost:3000/api/health.
 
-`/api/health` devuelve 200 solo si el Data API de Supabase responde con la clave
+`/api/health` devuelve 200 solo si el servicio Auth de Supabase responde con la clave
 configurada. Devuelve 503 si falta configuración o falla la conexión. No verifica
-tablas del producto ni un flujo de autenticación, que todavía no existen.
+tablas del producto ni un flujo de autenticación, que todavía no existen. La
+conectividad de PostgreSQL se comprobó por separado con `select 1` en ambos proyectos.
 
 ## Entornos y despliegue
 
