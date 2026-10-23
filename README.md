@@ -1,4 +1,47 @@
-# Hackathon
+# VIONTRIA · Hackathon
+
+## Aplicación publicada
+
+La aplicación principal es **VIONTRIA Flutter**, importada íntegramente desde
+`VIONTRIA_Flutter_Etapa1 (2).zip` en `apps/viontria_flutter/`.
+Vercel publica su versión web en https://hackathon-leonardo14.vercel.app.
+Incluye Inicio, Pastillero, Progreso, Historial médico, Asistente Vi, Red de apoyo
+y Medicamentos. Usa datos ficticios y estado en memoria; no requiere Supabase.
+
+### Ejecutar y verificar
+
+Con Flutter **3.41.2** instalado:
+
+```powershell
+cd apps/viontria_flutter
+flutter pub get --enforce-lockfile
+flutter analyze
+flutter test
+flutter run -d chrome
+flutter build web --release --no-web-resources-cdn
+```
+
+El README dentro de esa carpeta conserva toda la documentación original del ZIP.
+Se corrigió una expresión constante inválida del gráfico semanal, se actualizaron
+APIs de voz y del interruptor y se permitió que las tarjetas del pastillero
+crezcan con su contenido para evitar desbordamientos.
+Las carpetas Android incluidas son las originales; la validación de esta entrega
+se centra en la versión web.
+
+### Despliegue web
+
+`vercel.json` selecciona un sitio estático y publica
+`apps/viontria_flutter/build/web`. `scripts/build-flutter-web.sh` obtiene el SDK
+fijado si hace falta, instala las dependencias con el lockfile y compila la web.
+Los recursos del motor se sirven desde el propio despliegue.
+GitHub Actions analiza, prueba y compila Flutter en cada cambio a main/develop y PR.
+La conexión existente GitHub–Vercel despliega main a producción.
+
+## Infraestructura anterior
+
+La base Next.js y los archivos de infraestructura anteriores se conservan como
+referencia. No forman parte de la aplicación Flutter publicada. Las instrucciones
+siguientes describen esa base anterior, incluido su endpoint `/api/health`.
 
 Base de infraestructura con Next.js App Router, TypeScript, Supabase y Vercel.
 El producto y sus tablas aún no están definidos.

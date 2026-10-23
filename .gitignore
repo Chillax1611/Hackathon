@@ -9,3 +9,14 @@ out/
 .DS_Store
 supabase/.temp/
 supabase/.branches/
+
+# Flutter: source and lockfile are versioned, generated files stay local.
+**/.dart_tool/
+**/build/
+**/.flutter-plugins*
+**/.packages
+**/android/local.properties
+**/android/.gradle/
+**/.idea/
+**/*.iml
+**/GeneratedPluginRegistrant.java

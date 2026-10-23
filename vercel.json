@@ -1,7 +1,14 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "framework": "nextjs",
-  "buildCommand": "npm run build",
-  "installCommand": "npm ci",
-  "regions": ["iad1"]
+  "framework": null,
+  "buildCommand": "bash scripts/build-flutter-web.sh",
+  "installCommand": "echo 'Flutter dependencies are installed by the build script'",
+  "outputDirectory": "apps/viontria_flutter/build/web",
+  "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }],
+  "headers": [
+    {
+      "source": "/(index.html|flutter_bootstrap.js|flutter_service_worker.js)",
+      "headers": [{ "key": "Cache-Control", "value": "no-cache" }]
+    }
+  ]
 }

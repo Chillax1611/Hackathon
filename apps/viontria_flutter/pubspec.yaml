@@ -1,0 +1,21 @@
+name: viontria
+description: Reproducción Flutter del prototipo VIONTRIA para Android y web.
+publish_to: none
+version: 0.2.0+2
+
+environment:
+  sdk: '>=3.8.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # 7.5.0 exige Flutter 3.44; fijamos versión compatible con Dart >=3.8.
+  speech_to_text: 7.4.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true

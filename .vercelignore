@@ -5,3 +5,13 @@
 node_modules/
 .next/
 *.tsbuildinfo
+tmp/
+output/
+canvas-build/
+Canvas.pdf
+canva-preview.png
+canvas-preview.png
+rebuild_canvas.py
+apps/**/.dart_tool/
+apps/**/build/
+apps/**/.flutter-plugins*

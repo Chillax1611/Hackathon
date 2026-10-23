@@ -1,5 +1,15 @@
 # Infraestructura de Hackathon
 
+## Aplicación actual: VIONTRIA
+
+La producción sirve la versión web de `apps/viontria_flutter`, importada del ZIP
+VIONTRIA Flutter Etapa 1. `vercel.json` y `scripts/build-flutter-web.sh` controlan
+la compilación estática con Flutter 3.41.2. No necesita variables ni servicios de
+Supabase. La base Next.js y los recursos externos anteriores se conservan sin
+cambios. Su endpoint `/api/health` ya no forma parte del sitio publicado.
+
+Lo siguiente documenta la infraestructura original como referencia histórica.
+
 ## Recursos creados
 
 - GitHub privado: https://github.com/Chillax1611/Hackathon
